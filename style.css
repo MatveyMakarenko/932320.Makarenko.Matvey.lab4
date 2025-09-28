@@ -1,0 +1,136 @@
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #edeef0;
+}
+* {
+    font-family: sans-serif;
+    font-weight: 100;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    height: 28px;
+    background-color: #507299;
+    padding: 5px 0 5px 10vw;
+}
+footer {
+    text-align: center;
+    background-color: white;
+    color: #808080;
+    padding: 5px;
+    font-size: 12px;
+}
+
+.button {
+    color: #507299;
+    cursor: pointer;
+}
+
+#container {
+    display: flex;
+    margin: 0 auto;
+    flex: 1;
+}
+nav {
+    width: 200px;
+    flex-shrink: 0;
+}
+nav ul > li {
+    margin: 10px 0;
+    padding: 5px;
+    list-style: none;
+}
+nav ul{
+    padding: 0;
+}
+nav ul > li:hover {
+    background-color: #e1e5eb;
+}
+#posts {
+    flex: 1;
+    margin: 10px;
+}
+#sidebar {
+    display: none;
+    width: 140px;
+    height: fit-content;
+    position: sticky;
+    top: 48px;
+}
+
+.entry {
+    max-width: 400px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 4px #cdcdcd;
+    margin-top: 10px;
+}
+.entry-body {
+    font-weight: 100;
+}
+
+.entry-body > img {
+    max-width: 100%;
+}
+.entry-body::selection {
+    color: #008049;
+    background: #e0e4ea;
+}
+.entry-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    padding-top: 5px;
+    border-top: 2px solid #cdcdcd;
+}
+
+.widget {
+    background-color: white;
+    padding: 8px;
+    border-radius: 6px;
+    box-shadow: 0 0 4px #cdcdcd;
+}
+.widget:not(:first-child) {
+    margin-top: 10px;
+}
+.widget p {
+    background-color: #edeef0;
+}
+.widget-title {
+    font-weight: bold;
+    margin: 8px;
+}
+
+@media (min-width: 940px) {
+    #container {
+        width: 900px;
+    }
+    #sidebar {
+        display: block;
+    }
+}
+@media (max-width: 630px) {
+    #container {
+        flex-direction: column;
+        padding: 0 20px;
+    }
+    nav {
+        width: 100%;
+        text-align: center;
+    }
+    nav ul > li {
+        display: inline-block;
+        margin: 10px;
+    }
+    #posts {
+        margin: auto;
+        padding-bottom: 10px;
+    }
+}
